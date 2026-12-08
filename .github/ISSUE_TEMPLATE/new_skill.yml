@@ -1,0 +1,16 @@
+name: ✨ New skill or improvement
+description: Propose a new skill or a significant change to an existing one
+labels: [enhancement]
+body:
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use case
+      description: What should an agent be able to do? Give an example prompt.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Proposed scope
+      description: Which Slidev features would it cover? Does it overlap with an existing skill?

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "slidev-skills",
+  "owner": {
+    "name": "Slidev Skills contributors"
+  },
+  "metadata": {
+    "description": "20 agent skills for building high-quality Slidev presentations.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "slidev-skills",
+      "source": "./",
+      "description": "Agent skills covering the full Slidev workflow: scaffolding, Markdown syntax, layouts, components, code blocks, Magic Move, Monaco, Mermaid, PlantUML, LaTeX, animations, transitions, presenter mode, drawings, navigation, themes, styling, export and deployment.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": [
+        "slidev",
+        "presentations",
+        "slides",
+        "markdown",
+        "vue",
+        "skills"
+      ],
+      "category": "productivity",
+      "strict": false,
+      "skills": [
+        "./skills/getting-started/slidev-project-structure",
+        "./skills/getting-started/slidev-quick-start",
+        "./skills/content/slidev-components",
+        "./skills/content/slidev-layouts",
+        "./skills/content/slidev-syntax-guide",
+        "./skills/code/slidev-code-blocks",
+        "./skills/code/slidev-magic-move",
+        "./skills/code/slidev-monaco-editor",
+        "./skills/visuals/slidev-latex",
+        "./skills/visuals/slidev-mermaid",
+        "./skills/visuals/slidev-plantuml",
+        "./skills/animations/slidev-click-animations",
+        "./skills/animations/slidev-transitions",
+        "./skills/presentation/slidev-drawings",
+        "./skills/presentation/slidev-navigation",
+        "./skills/presentation/slidev-presenter-mode",
+        "./skills/customization/slidev-styling",
+        "./skills/customization/slidev-themes",
+        "./skills/export/slidev-deployment",
+        "./skills/export/slidev-export"
+      ]
+    }
+  ]
+}

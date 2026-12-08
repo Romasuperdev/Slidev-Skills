@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Slidev documentation
+    url: https://sli.dev/guide/
+    about: Questions about Slidev itself belong in the official docs and repository.

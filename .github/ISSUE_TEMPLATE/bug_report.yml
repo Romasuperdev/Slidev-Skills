@@ -1,0 +1,33 @@
+name: 🐛 Incorrect or outdated skill
+description: A skill produces Slidev code that does not render or is out of date
+labels: [bug]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: slidev-magic-move
+    validations:
+      required: true
+  - type: input
+    id: slidev-version
+    attributes:
+      label: Slidev version
+      placeholder: "@slidev/cli 52.x"
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and version
+      placeholder: Claude Code 2.x / Cursor / Codex / Windsurf
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the prompt, the generated Markdown and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Reference
+      description: Link to the relevant page of the official Slidev docs, if any.
